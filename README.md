@@ -4,21 +4,20 @@ questions i’m working through. i’ll link the notes as i go.
 
 ## money on computers
 
-- when i deposit a $20 bill, the bank has the bill and i have $20 in my account. did we just make $40?
-- before computers, what stopped me from withdrawing the same $20 at two different branches?
-- if my balance is just a number in a database, what stops someone from adding a zero?
-- what’s the difference between $20 in my bank account and $20 worth of stablecoins in a wallet?
+- if my bank says i have $236 but only $150 is available, where’s the other $86?
+- when my bank lends me $1,000, does someone else’s balance go down by $1,000?
+- usdc is a stablecoin meant to be worth $1. why did it trade for 86¢ one weekend? what changed?
 
 ## money moved by computers
 
-- when money leaves my account but hasn’t reached yours, where is it?
-- if i pay a freelancer in dollars and they get rupees, who makes the exchange?
-- why does a shop pay a fee when i tap my card? who gets it?
-- if we both use the same stablecoin, why do we also have to agree on a network?
+- my fare came out of my account, but the driver hasn’t been paid. if i try again, could both payments go through?
+- i have $200 to send to india. how can the app that charges a fee deliver more rupees than the “free” one?
+- i sent usdc to the right address on the wrong network. where is it, and who can move it now?
+- a stranger says they sent me $300 by mistake. why isn’t sending it back the same as undoing the payment?
 
 ## money spent by computers
 
+- i got a new card and never gave my gym the number. how did it charge me again?
 - [if i give an agent $20 to spend, what exactly have i given it?](notes/how-computers-use-money.md)
-- how is letting an agent pay my bills different from setting up autopay?
-- if i build an ai app and my friends use it, who pays for all their questions?
-- could an agent earn enough to cover what it costs to run?
+- my ai agent can spend less than $3 without asking me. can it spend $2.99 six times?
+- if my agent books the right hotel for the wrong weekend, who pays for the mistake?
